@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://coeudrj4gpjmn"]
+
+[ext_resource type="Script" uid="uid://cwlqm4lhhl1dy" path="res://scripts/rubiks cube/visuals/RubiksCube.gd" id="1_hoik4"]
+[ext_resource type="Script" uid="uid://cdcyl7abkxq3e" path="res://scripts/rubiks cube/visuals/CubeMover.gd" id="2_1nk73"]
+[ext_resource type="Script" uid="uid://b3eijwvkh2jww" path="res://scripts/rubiks cube/encoding/positioning/CubePositioning.gd" id="3_ekq50"]
+
+[node name="RubiksCube" type="Node3D" unique_id=652891048]
+script = ExtResource("1_hoik4")
+thickness = 0.01
+width = 0.04
+color1 = Color(1, 0, 0, 1)
+color2 = Color(1, 0.51666665, 0, 1)
+color3 = Color(1, 1, 1, 1)
+color4 = Color(1, 1, 0, 1)
+color5 = Color(0, 0.14117648, 0.9490196, 1)
+color6 = Color(0, 0.98, 0.016333317, 1)
+
+[node name="RotationNode" type="Node3D" parent="." unique_id=626334354]
+
+[node name="CubeMover" type="Node" parent="." unique_id=1092428730 node_paths=PackedStringArray("rubiks_cube")]
+script = ExtResource("2_1nk73")
+rubiks_cube = NodePath("..")
+move_code = "X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3X1X2X3"
+
+[node name="CubePositioning" type="Node" parent="." unique_id=1077012686 node_paths=PackedStringArray("rubiks_cube")]
+script = ExtResource("3_ekq50")
+rubiks_cube = NodePath("..")
+metadata/_custom_type_script = "uid://b3eijwvkh2jww"
+
+[connection signal="cube_ready" from="." to="CubeMover" method="_on_rubiks_cube_cube_ready"]

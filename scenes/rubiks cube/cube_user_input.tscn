@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://bvir7dqkca3ef"]
+
+[ext_resource type="Script" uid="uid://dyghenkbnmwcv" path="res://scripts/rubiks cube/input/CubeUserInput.gd" id="1_lwoi4"]
+
+[node name="CubeUserInput" type="Control" unique_id=1577226590]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_vertical = 3
+script = ExtResource("1_lwoi4")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1270909659]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+
+[node name="L" type="Button" parent="HBoxContainer" unique_id=1946385958]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "L"
+
+[node name="R" type="Button" parent="HBoxContainer" unique_id=126936955]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "R"
+
+[node name="U" type="Button" parent="HBoxContainer" unique_id=483416181]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "U"
+
+[node name="D" type="Button" parent="HBoxContainer" unique_id=1882034297]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "D"
+
+[node name="F" type="Button" parent="HBoxContainer" unique_id=494615513]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "F"
+
+[node name="B" type="Button" parent="HBoxContainer" unique_id=1020518352]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "B"
+
+[connection signal="pressed" from="HBoxContainer/L" to="." method="_on_left_pressed"]
+[connection signal="pressed" from="HBoxContainer/R" to="." method="_on_right_pressed"]
+[connection signal="pressed" from="HBoxContainer/U" to="." method="_on_up_pressed"]
+[connection signal="pressed" from="HBoxContainer/D" to="." method="_on_down_pressed"]
+[connection signal="pressed" from="HBoxContainer/F" to="." method="_on_front_pressed"]
+[connection signal="pressed" from="HBoxContainer/B" to="." method="_on_back_pressed"]

@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://beegctn6tcahc"]
+
+[ext_resource type="Script" uid="uid://boj5imsxpig3m" path="res://scripts/camera/RotatorCamera.gd" id="1_2c4rc"]
+
+[node name="RotatorCamera" type="Node3D" unique_id=1247567101]
+transform = Transform3D(0.7071067, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, 0.7071067, 0, 0, 0)
+script = ExtResource("1_2c4rc")
+
+[node name="Helper" type="Node3D" parent="." unique_id=1445664080]
+transform = Transform3D(1, 0, 0, 0, 0.70710677, 0.70710677, 0, -0.70710677, 0.70710677, 0, 0, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Helper" unique_id=236669478]
+transform = Transform3D(1.0000001, 0, 0, 0, 1, 0, 0, 0, 1.0000001, 0, 0, 1.5)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="Helper/Camera3D" unique_id=1099190696]
+transform = Transform3D(0.9999999, -7.450581e-09, 2.9802322e-08, -7.450581e-09, 0.99999994, -7.450581e-09, 2.9802322e-08, -7.450581e-09, 0.99999994, 0, 0, 0)
+light_energy = 1.254
+spot_range = 5.4872303
+spot_angle = 49.761658

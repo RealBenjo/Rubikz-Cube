@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://c60mnjlwe6641"]
+
+[ext_resource type="PackedScene" uid="uid://coeudrj4gpjmn" path="res://scenes/rubiks cube/rubiks_cube.tscn" id="1_rqmot"]
+[ext_resource type="PackedScene" uid="uid://beegctn6tcahc" path="res://scenes/camera/rotator_camera.tscn" id="2_cep87"]
+
+[sub_resource type="Environment" id="Environment_rqmot"]
+background_mode = 1
+background_color = Color(0.06053035, 0.06053035, 0.060530342, 1)
+ambient_light_color = Color(0.8047426, 0.80474263, 0.8047426, 1)
+
+[node name="ObservationRoom" type="Node3D" unique_id=1273323700]
+
+[node name="RubiksCube" parent="." unique_id=652891048 instance=ExtResource("1_rqmot")]
+
+[node name="RotatorCamera" parent="." unique_id=1247567101 instance=ExtResource("2_cep87")]
+
+[node name="Node3D" type="Node3D" parent="." unique_id=1402794378]
+transform = Transform3D(0.786795, 0, 0.6172144, 0, 1, 0, -0.6172144, 0, 0.786795, 0, 0, 5.192692)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Node3D" unique_id=149947527]
+environment = SubResource("Environment_rqmot")
